@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#174b62">
+<title>تخته تعاملی ریاضی ششم | کلاس ششم نصر</title>
+<style>
+:root{--ink:#183b4b;--muted:#607782;--paper:#f3f8f6;--card:#fff;--teal:#287d78;--gold:#f2bd55;--line:#dce8e4;--soft:#e8f3ef}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(145deg,#edf6f2,#f8f5e9);font-family:Tahoma,Arial,sans-serif;color:var(--ink);line-height:1.9}
+main{max-width:920px;margin:24px auto;padding:16px}
+.hero{background:linear-gradient(120deg,#174b62,#287d78);color:#fff;border-radius:22px;padding:25px;box-shadow:0 12px 30px #174b6220}
+.hero small{opacity:.9}.hero h1{font-size:clamp(1.5rem,4vw,2.2rem);margin:8px 0}.hero p{margin:0}
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:15px}.pill{background:#ffffff20;border:1px solid #ffffff40;border-radius:30px;padding:3px 12px;font-size:.85rem}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:16px 0}
+button{font:inherit;cursor:pointer;border:0}
+.tab,.btn{border-radius:12px;padding:11px 14px;background:#e5efeb;color:var(--ink);font-weight:bold;border:1px solid var(--line)}
+.tab.active,.btn.primary{background:var(--teal);color:white;border-color:var(--teal)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin:12px 0;box-shadow:0 5px 18px #174b6209}
+h2{font-size:1.25rem;margin:0 0 8px}h3{margin:0 0 8px;font-size:1.05rem}
+.fraction-demo{display:flex;align-items:center;justify-content:center;gap:25px;flex-wrap:wrap;margin:20px 0}
+.pizza{width:124px;height:124px;display:grid;grid-template-columns:1fr 1fr;gap:4px;transform:rotate(0deg)}
+.pizza span{background:#dce8e4;border-radius:8px}.pizza span:nth-child(-n+2){background:#278b80}
+.note{color:var(--muted);font-size:.94rem}.answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:14px}
+.answer{border:1px solid var(--line);background:#fff;border-radius:12px;padding:12px;color:var(--ink);font-weight:bold}
+.answer:hover,.answer:focus,.tab:focus,.btn:focus{outline:3px solid #f2bd5580;outline-offset:2px}
+.feedback{font-weight:bold;margin:12px 0 0;min-height:32px}
+input{width:100%;padding:12px;border:1px solid #cbdcd6;border-radius:11px;font:inherit;background:#fff;color:var(--ink);margin:10px 0}
+.scorebar{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#fff7e6;border:1px solid #f0dfb8;border-radius:15px;padding:13px 17px;margin-top:15px}
+.score{font-size:1.3rem;font-weight:bold;color:#8b5a0b}
+footer{text-align:center;color:var(--muted);font-size:.9rem;padding:15px}
+[hidden]{display:none!important}
+@media(max-width:560px){main{margin:8px auto;padding:11px}.hero{padding:20px}nav{grid-template-columns:repeat(2,1fr)}.panel{padding:16px}.answers{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<main id="board">
+<header class="hero">
+  <small>مدرسه قرآنی متقین • کلاس ششم نصر</small>
+  <h1>🌟 سرزمین شگفت‌انگیز ریاضی</h1>
+  <p>با فکر کردن، کشف کردن و بازی کردن یاد می‌گیریم.</p>
+  <div class="pills"><span class="pill">آموزش مفهومی</span><span class="pill">بازی و سرگرمی</span><span class="pill">آزمون و چالش</span></div>
+</header>
+<nav aria-label="بخش‌های تخته">
+  <button class="tab active" data-tab="lesson">📚 آموزش</button>
+  <button class="tab" data-tab="game">🎮 بازی ریاضی</button>
+  <button class="tab" data-tab="quiz">📝 آزمون</button>
+  <button class="tab" data-tab="challenge">💡 چالش ذهنی</button>
+</nav>
+<section id="lesson" class="panel">
+  <h2>🍰 درس امروز: کسرها</h2>
+  <p>کسر نشان می‌دهد چه بخشی از یک کل را انتخاب کرده‌ایم. هرگاه یک شکل به قسمت‌های مساوی تقسیم شود، می‌توانیم بخش انتخاب‌شده را با کسر نشان دهیم.</p>
+  <div class="fraction-demo">
+    <div style="text-align:center">
+      <div class="pizza" aria-label="دو قسمت از چهار قسمت رنگ شده است"><span></span><span></span><span></span><span></span></div>
+      <strong>۲/۴ = ۱/۲</strong>
+    </div>
+    <p style="max-width:390px">دو قسمت از چهار قسمت مساوی رنگ شده است؛ یعنی نصف شکل. پس کسرهای ۲/۴ و ۱/۲ با هم برابرند.</p>
+  </div>
+  <hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
+  <h3>🔍 تمرین کشف کسر</h3>
+  <p>اگر یک پیتزا را به ۸ قسمت مساوی تقسیم کنیم و ۳ قسمت آن را بخوریم، چه کسری از پیتزا باقی می‌ماند؟</p>
+  <button class="btn primary" id="showLesson">نمایش پاسخ</button>
+  <p class="feedback" id="lessonAnswer" aria-live="polite"></p>
+</section>
+<section id="game" class="panel" hidden>
+  <h2>🎯 بازی سریع ریاضی</h2>
+  <p>حاصل عبارت زیر را انتخاب کن:</p>
+  <div style="font-size:2rem;font-weight:bold;text-align:center;margin:20px">۳/۴ + ۱/۴ = ؟</div>
+  <div class="answers">
+    <button class="answer" data-game="0">۱/۲</button><button class="answer" data-game="1">۱</button>
+    <button class="answer" data-game="0">۲/۴</button><button class="answer" data-game="0">۳/۴</button>
+  </div>
+  <p class="feedback" id="gameFeedback" aria-live="polite"></p>
+</section>
+<section id="quiz" class="panel" hidden>
+  <h2>📝 آزمون کوچک</h2>
+  <p>کدام کسر با ۲/۳ برابر است؟</p>
+  <div class="answers">
+    <button class="answer" data-quiz="1">۴/۶</button><button class="answer" data-quiz="0">۳/۶</button>
+    <button class="answer" data-quiz="0">۲/۶</button><button class="answer" data-quiz="0">۲/۵</button>
+  </div>
+  <p class="feedback" id="quizFeedback" aria-live="polite"></p>
+</section>
+<section id="challenge" class="panel" hidden>
+  <h2>🧠 کارآگاه ریاضی</h2>
+  <p>علی ۲/۵ یک کتاب را روز اول و ۱/۵ آن را روز دوم مطالعه کرد. در مجموع چه کسری از کتاب را خوانده است؟</p>
+  <input id="challengeInput" type="text" inputmode="text" placeholder="پاسخ را بنویس؛ مثلاً ۳/۵" aria-label="پاسخ چالش">
+  <button class="btn primary" id="checkChallenge">بررسی پاسخ</button>
+  <p class="feedback" id="challengeFeedback" aria-live="polite"></p>
+</section>
+<div class="scorebar"><div><strong>🏅 نشان یادگیری من</strong><div class="note">برای هر فعالیتی که درست انجام بدهی، یک ستاره می‌گیری.</div></div><div class="score" id="score">۰ ⭐</div></div>
+<footer>با تلاش و اندیشه، هر روز یک قدم به دانایی نزدیک‌تر می‌شویم 🌱<br><strong>طراح: عاطفه صیدی</strong></footer>
+</main>
+<script>
+(()=> {
+ const root=document.getElementById('board'); let score=0; const earned=new Set();
+ const fa=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+ function award(key){if(!earned.has(key)){earned.add(key);score++;document.getElementById('score').textContent=fa(score)+' ⭐';}}
+ document.querySelectorAll('[data-tab]').forEach(button=>button.addEventListener('click',()=>{
+   document.querySelectorAll('[data-tab]').forEach(b=>b.classList.toggle('active',b===button));
+   ['lesson','game','quiz','challenge'].forEach(id=>document.getElementById(id).hidden=id!==button.dataset.tab);
+ }));
+ document.getElementById('showLesson').addEventListener('click',()=>{
+   document.getElementById('lessonAnswer').textContent='۵/۸ از پیتزا باقی مانده است. آفرین!';
+   award('lesson');
+ });
+ document.querySelectorAll('[data-game]').forEach(button=>button.addEventListener('click',()=>{
+   const correct=button.dataset.game==='1';
+   document.getElementById('gameFeedback').textContent=correct?'🌟 آفرین! پاسخ درست است.':'دوباره فکر کن؛ مخرج‌ها برابرند، صورت‌ها را جمع کن.';
+   if(correct)award('game');
+ }));
+ document.querySelectorAll('[data-quiz]').forEach(button=>button.addEventListener('click',()=>{
+   const correct=button.dataset.quiz==='1';
+   document.getElementById('quizFeedback').textContent=correct?'👏 درست پاسخ دادی! ۲/۳ و ۴/۶ برابرند.':'این گزینه درست نیست؛ صورت و مخرج را در یک عدد ضرب کن.';
+   if(correct)award('quiz');
+ }));
+ document.getElementById('checkChallenge').addEventListener('click',()=>{
+   const value=document.getElementById('challengeInput').value.replace(/\s/g,'').replace(/[۰-۹]/g,d=>'۰۱۲۳۴۵۶۷۸۹'.indexOf(d));
+   const correct=value==='3/5';
+   document.getElementById('challengeFeedback').textContent=correct?'🌟 عالی! ۲/۵ + ۱/۵ = ۳/۵':'هنوز نه؛ چون مخرج‌ها برابرند، صورت‌ها را جمع کن.';
+   if(correct)award('challenge');
+ });
+})();
+</script>
+</body>
+</html>
